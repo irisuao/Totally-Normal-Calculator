@@ -1,6 +1,5 @@
 # Totally-Normal-Calculator
 Normal calculator! or is it? *vsauce music*
 
-go to releases to download
-just saying
-okay bye bye
+go to releases to download it,
+okay bye bye.
